@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+node_modules/
+.env*
+qa/
+local-only/
+*.sqlite*
