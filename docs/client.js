@@ -9,12 +9,15 @@ export const cached = db => new Promise((resolve,reject)=>{const r=db.transactio
 export const persist = (db,row) => new Promise((resolve,reject)=>{const tx=db.transaction('summaries','readwrite');tx.objectStore('summaries').put(row);tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error);});
 
 export class PageSummaries {
-  constructor(catalog, request, save) { this.catalog=catalog;this.request=request;this.save=save;this.generation=0;this.queue=[];this.active=0;this.revision=-1; }
+  constructor(catalog, request, save, ready=()=>true) { this.catalog=catalog;this.request=request;this.save=save;this.ready=ready;this.generation=0;this.queue=[];this.active=0;this.revision=-1; }
   select(urls,revision) {
     if (revision<=this.revision) return;
-    this.revision=revision; this.generation++;
+    this.revision=revision;this.start(urls);
+  }
+  start(urls) {
+    this.generation++;
     this.queue=[];this.catalog.status.clear();this.catalog.current=[...new Set(urls)].filter(u=>this.catalog.items.has(u)).slice(0,10);this.catalog.paused=false;
-    this.queue=this.catalog.current.filter(u=>!this.catalog.items.get(u).summary).map(url=>({url,generation:this.generation}));this.pump();
+    this.queue=this.ready()?this.catalog.current.filter(u=>!this.catalog.items.get(u).summary).map(url=>({url,generation:this.generation})):[];this.pump();
   }
   pause() { this.generation++;this.queue=[];this.catalog.paused=true;this.catalog.running=this.active>0; }
   pump() {

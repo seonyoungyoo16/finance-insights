@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {Catalog} from '../docs/catalog.js';
 import {PageSummaries,financeAdapter} from '../docs/client.js';
+import {connectionCode} from '../docs/connection.js';
 const rules=JSON.parse(await readFile(new URL('../docs/rules.json',import.meta.url)));
 const data=JSON.parse(await readFile(new URL('../docs/data.json',import.meta.url)));
 test('full export, ten per page and filters',()=>{
@@ -38,4 +39,15 @@ test('request adapter fixes page size and does not change the visible window',as
   const q=new URLSearchParams();urls.forEach(u=>q.append('url',u));
   assert.deepEqual((await (await api('/api/finance-insights/page?'+q)).json()).items.map(r=>r.url),urls);
   runner.pause();
+});
+test('no summaries before connection; resume keeps page revision ordering',async()=>{
+  const c=new Catalog(data,rules);let connected=false,calls=0;
+  const runner=new PageSummaries(c,async()=>{calls++;throw Error('controlled offline');},async()=>{},()=>connected);
+  const urls=c.page(new URLSearchParams('state=pending')).items.map(r=>r.url);
+  runner.select(urls,1);await new Promise(r=>setImmediate(r));assert.equal(calls,0);assert.equal(c.running,false);
+  connected=true;runner.select(urls,2);await new Promise(r=>setImmediate(r));assert.equal(calls,10);
+});
+test('connection code survives storage failures and supports disconnect',()=>{
+  const storage={getItem(){throw Error('blocked');},setItem(){throw Error('blocked');},removeItem(){throw Error('blocked');}};
+  const code=connectionCode(storage);assert.equal(code.get(),'');code.set('fixture-code');assert.equal(code.get(),'fixture-code');code.set('');assert.equal(code.get(),'');
 });

@@ -14,3 +14,14 @@
 .finance-source-table summary{min-height:44px;display:list-item;padding-block:10px}
 .finance-source-table details a{min-height:44px;padding-block:10px}
 @media(max-width:635px){.finance-period{flex-basis:100%}.finance-actions button{flex:1}}
+#finance-board .finance-connection{display:flex;align-items:start;justify-content:space-between;gap:24px;margin:0 0 24px;padding:20px;background:var(--surface,#fff);border:1px solid #d4ddec;border-radius:12px}
+#finance-board .finance-connection h2{font-size:15px;margin:0 0 6px}
+#finance-board .finance-connection p{max-width:68ch;font-size:13px;line-height:1.7;margin:0;color:#42546f}
+#summary-connect-form{flex:0 1 380px;min-width:260px}
+#summary-connect-form label{display:block;font-size:13px;margin-bottom:6px}
+#finance-board .finance-connect-controls{display:flex;gap:8px;align-items:center}
+#summary-code{width:100%;min-width:0;height:38px;border:1px solid #b8c8df;border-radius:6px;padding:6px 10px;background:#fff;color:#152e4d;font:inherit}
+#summary-connect-form button{white-space:nowrap}
+#finance-board #summary-connection-status{margin-top:8px}
+#summary-connection-status[data-error="true"]{color:#9d2525}
+@media(max-width:700px){#finance-board .finance-connection{display:block;padding:16px}#summary-connect-form{margin-top:14px;min-width:0}}
