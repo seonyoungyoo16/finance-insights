@@ -1,11 +1,13 @@
+const koreaDayFormatter=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit',day:'2-digit'});
+const koreaDay=now=>koreaDayFormatter.format(new Date(now));
 export const accepting=(row,now=Date.now())=>{
-  const today=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date(now));
+  const today=koreaDay(now);
   return !(row.start&&row.start>today)&&!(row.end&&row.end<today)&&!(row.opensAt&&Date.parse(row.opensAt)>now)&&!(row.closesAt&&Date.parse(row.closesAt)<=now)&&!!(row.end||row.listedOpen);
 };
 export function privateView(publicView,pc,now=Date.now()) {
   const byUrl=new Map();
   for(const row of pc?.contests||[])for(const url of [row.sourceUrl,...(row.sourceLinks||[]).map(l=>l.url)])if(row.participation)byUrl.set(url,row.participation);
-  return {...publicView,contests:publicView.contests.filter(r=>accepting(r,now)).map(row=>{const participation=[row.sourceUrl,...(row.sourceLinks||[]).map(l=>l.url)].map(u=>byUrl.get(u)).find(Boolean);return participation?{...row,participation}:{...row};}),pcConnected:!!pc,ticktick:pc?.ticktick||{connected:false,checked:true,pending:0}};
+  return {...publicView,today:koreaDay(now),contests:publicView.contests.filter(r=>accepting(r,now)).map(row=>{const participation=[row.sourceUrl,...(row.sourceLinks||[]).map(l=>l.url)].map(u=>byUrl.get(u)).find(Boolean);return participation?{...row,participation}:{...row};}),pcConnected:!!pc,ticktick:pc?.ticktick||{connected:false,checked:true,pending:0}};
 }
 export class ContestClient {
   constructor(seed,config,code,{fetcher=(...args)=>fetch(...args),candidate=()=>'',changed=()=>{}}={}) {

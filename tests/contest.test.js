@@ -11,6 +11,11 @@ test('join personal settings without mutating public data; disconnected view is 
   assert.equal(privateView(source,pc).contests[0].participation.status,'participating');assert.equal(source.contests[0].participation,undefined);
   assert.equal(privateView(source,null).contests[0].participation,undefined);
 });
+test('cached catalogue uses the current Korean day across midnight',()=>{
+  const now=Date.parse('2026-12-04T15:01:00Z');
+  const view=privateView({today:'2026-12-04',contests:[row,{...row,sourceUrl:'https://publisher.test/expired',end:'2026-12-04'}],sources:[]},null,now);
+  assert.equal(view.today,'2026-12-05');assert.equal(view.contests.length,1);
+});
 test('PC access remains loopback and personal writes never use the cloud host',async()=>{
   let value='fixture-private-code';const code={get:()=>value,set:v=>value=v};const calls=[];
   const config={apiBase:'https://public.test',pcBase:'http://127.0.0.1:8783'};
