@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ko" data-type="software">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="접수 중인 AI 공모전 검색과 이 PC의 참가·준비 일정">
+  <meta name="page-type" content="software">
+  <meta name="site-kind" content="software">
+  <title>AI 공모전 · 수집 보드</title>
+  <link rel="stylesheet" href="../shell.css">
+  <link rel="stylesheet" href="../board.css"><script type="module" src="../contest-bootstrap.js"></script>
+</head>
+<body>
+  <a class="app-skip" href="#page-content">본문으로 건너뛰기</a>
+  <div class="app-shell">
+    <aside class="app-sidebar">
+      <div class="app-brand">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m12 3 9 5-9 5-9-5 9-5Z M3 12l9 5 9-5 M3 16l9 5 9-5"/>
+        </svg>
+        <span>수집 보드</span>
+      </div>
+      <nav class="app-nav" aria-labelledby="app-nav-title">
+        <p id="app-nav-title">수집 페이지</p>
+        <ul><li><a href="./" aria-current="page">AI 공모전</a></li><li><a href="../">금융-인사이트</a></li></ul>
+      </nav>
+    </aside>
+    <main id="page-content" class="app-content" tabindex="-1">
+      <div id="contest-board">
+  <header class="contest-toolbar">
+    <div class="contest-heading">
+      <h1>AI 공모전</h1>
+      <p>접수 중인 공고</p>
+    </div>
+    <div class="contest-actions">
+      <span id="ticktick-connection" role="status">TickTick Local 연결 확인 중</span>
+      <button class="contest-sync" type="button">선택 일정 동기화</button>
+      <a href="https://www.onoffmix.com/event/main/?c=105" target="_blank" rel="noopener noreferrer">온오프믹스 목록 ↗</a>
+      <button class="contest-refresh" type="button">수집 새로고침</button>
+    </div>
+  </header>
+  <section class="pc-connection" aria-label="이 PC의 참가·일정 연결"><div><h2>이 PC의 참가·일정 연결</h2><p>개인 참가 정보는 이 PC에 보관합니다. 연결 프로그램과 TickTick Local 앱을 실행한 뒤 본인용 연결 코드로 연결하세요.</p></div><form id="pc-connect-form"><label for="pc-code">연결 코드</label><div class="pc-controls"><input id="pc-code" type="password" autocomplete="off" required><button type="submit">이 PC 연결</button><button id="pc-disconnect" type="button" hidden>연결 해제</button></div><p id="pc-connection-status" role="status">공개 목록은 연결 없이 읽을 수 있습니다.</p></form></section>
+<p id="participation-notice" role="status" hidden></p>
+  <section id="participation-panel" aria-labelledby="participation-title" hidden>
+    <div class="participation-heading"><div><h2 id="participation-title">참가·준비 일정</h2><p>선택한 공모전의 마감 일정과 준비 할 일을 TickTick Local에 보냅니다.</p></div><button class="participation-close" type="button">닫기</button></div>
+    <form id="participation-form">
+      <label class="participation-wide">공모전명<input id="participation-name" readonly></label>
+      <label>참가 상태<select id="participation-state"><option value="undecided">미정</option><option value="participating">참가 예정</option><option value="submitted">제출 완료</option><option value="declined">불참</option></select></label>
+      <label>공고 마감일<input id="participation-deadline" readonly></label>
+      <label>준비 시작 일시 · 한국 시각 (선택)<input id="participation-start" type="datetime-local"></label>
+      <label>예상 작업 시간 (분)<input id="participation-minutes" type="number" min="5" max="480" step="1" value="60" required></label>
+      <section class="participation-wide participation-preview" aria-labelledby="participation-preview-title"><h3 id="participation-preview-title">TickTick Local · AI 공모전 목록</h3><div id="participation-preview-items"></div><p id="participation-alpen"></p></section>
+      <p class="participation-wide participation-policy">사이트 → TickTick Local 단방향입니다. 앱이 닫혀 있으면 대기로 저장하고 다음 연결 때 보냅니다. 미정·불참으로 바꾸면 이 사이트가 만든 연결 일정만 휴지통으로 옮깁니다. 연결 일정의 제목·설명·날짜·완료 여부는 사이트가 기준입니다.</p>
+      <p class="participation-wide participation-error" role="alert" hidden></p>
+      <div class="participation-wide participation-buttons"><button type="button" class="participation-cancel">취소</button><button type="submit" class="participation-submit">저장·TickTick 보내기</button></div>
+    </form>
+  </section>
+  <section class="contest-window" aria-label="공모전 목록">
+    <div class="contest-controls">
+      <label class="contest-search">
+        <span class="contest-search-icon" aria-hidden="true"></span>
+        <input type="search" aria-label="공모전 검색" placeholder="공모전명, 주최 기관, 키워드 검색">
+      </label>
+      <label class="contest-source-filter">
+        <span>출처</span>
+        <select aria-label="출처"><option value="">전체</option></select>
+      </label>
+      <button class="contest-columns-toggle" type="button" aria-pressed="false">전체 열</button>
+    </div>
+    <div class="contest-summary">
+      <span class="contest-count" aria-live="polite"></span>
+      <div class="contest-summary-actions">
+        <button class="contest-reset" type="button" hidden>필터 초기화</button>
+        <button class="contest-mobile-sort" type="button">마감 가까운 순</button>
+      </div>
+    </div>
+    <p class="contest-collection" role="status" hidden></p>
+    <div class="contest-data">
+      <div class="contest-scroll" role="region" aria-label="공모전 표 가로 스크롤" tabindex="0">
+        <table role="table" aria-label="공모전 목록">
+          <thead role="rowgroup"><tr role="row"></tr></thead>
+          <tbody role="rowgroup"></tbody>
+        </table>
+      </div>
+      <section class="contest-menu" aria-labelledby="contest-menu-title" hidden>
+        <div class="contest-menu-heading">
+          <h2 id="contest-menu-title"></h2>
+          <button type="button" class="contest-close" aria-label="닫기">×</button>
+        </div>
+        <div class="contest-sort">
+          <button type="button" data-sort="asc">↑ 오름차순</button>
+          <button type="button" data-sort="desc">↓ 내림차순</button>
+        </div>
+        <fieldset>
+          <legend>표시할 값</legend>
+          <div class="contest-options"></div>
+        </fieldset>
+        <button class="contest-apply" type="button">필터 적용</button>
+      </section>
+    </div>
+  </section>
+  <details class="contest-coverage">
+    <summary>사이트별 수집 상태</summary>
+    <ul class="contest-sources"></ul>
+  </details>
+</div>
+
+    </main>
+  </div>
+</body>
+</html>
