@@ -25,6 +25,7 @@ def public_row(row):
 class ContestCatalogue:
     def __init__(self, seed, *, collector=collect_source, now=lambda:datetime.now(SEOUL), cooldown=0):
         self.results=seed['results'];self.collector=collector;self.now=now;self.cooldown=cooldown
+        self.curated=list({row['sourceUrl']:row for value in seed.get('curatedContests',[]) if (row:=public_row(value)).get('sourceUrl')}.values())
         self.lock=threading.RLock();self.running=False;self.pending=set();self.last_started=None
     def view(self):
         now=self.now();rows=[];sources=[]
@@ -34,6 +35,11 @@ class ContestCatalogue:
                 rows.extend(records)
                 sources.append({'key':key,'name':source.name,'url':source.list_url,'count':sum(is_accepting(r,now) for r in records),'state':'collecting' if key in self.pending else saved.get('state','pending'),'message':saved.get('message'),'collected_at':saved.get('collected_at')})
             running=self.running
+        known={row.get('sourceUrl') for row in rows}
+        rows.extend(row for row in self.curated if row['sourceUrl'] not in known)
+        for index,name in enumerate(dict.fromkeys(row.get('source','공모전') for row in self.curated)):
+            records=[row for row in self.curated if row.get('source','공모전')==name]
+            sources.append({'key':f'curated-{index}','name':name,'url':records[0].get('homepage') or records[0]['sourceUrl'],'count':sum(is_accepting(row,now) for row in records),'state':'ok','message':None,'collected_at':None})
         return {'sources':sources,'contests':group_contests(rows,now),'today':now.date().isoformat(),'running':running,'ticktick':{'connected':False,'checked':True,'pending':0},'pcConnected':False}
     def refresh(self):
         with self.lock:
