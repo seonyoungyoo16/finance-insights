@@ -1,8 +1,10 @@
 FROM python:3.13-slim
 WORKDIR /app
 COPY requirements.txt .
-RUN pip install --no-cache-dir -r requirements.txt
+ENV PLAYWRIGHT_BROWSERS_PATH=/ms-playwright
+RUN pip install --no-cache-dir -r requirements.txt && python -m playwright install --with-deps chromium
 COPY backend ./backend
 COPY docs/data.json ./docs/data.json
+COPY docs/contests.json ./docs/contests.json
 ENV PYTHONUNBUFFERED=1
 CMD ["python", "-m", "backend.server"]

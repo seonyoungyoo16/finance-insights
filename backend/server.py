@@ -47,7 +47,7 @@ class SummaryService:
         finally:
             with self.lock: self.busy.discard(url)
 
-def handler_for(service, origins):
+def handler_for(service, origins, contests=None):
     class Handler(BaseHTTPRequestHandler):
         def log_message(self,*args): pass
         def permitted(self):
@@ -70,14 +70,17 @@ def handler_for(service, origins):
             self.send_header('Access-Control-Allow-Headers','Authorization,Content-Type')
             self.send_header('Vary','Origin'); self.send_header('Content-Length','0'); self.end_headers()
         def do_GET(self):
+            if self.path=='/v1/contests' and contests:return self.reply(200,contests.view())
             if self.path!='/health': return self.reply(404,{'error':'경로를 찾지 못했습니다.'})
             return self.reply(200,{'ok':True,'model':'claude-haiku-5-5','catalogue':len(service.catalogue),'configured':bool(service.token and os.environ.get('ANTHROPIC_API_KEY'))})
         def do_POST(self):
             try:
                 if not self.permitted(): raise Rejected(403,'허용되지 않은 출처입니다.')
-                if self.path not in {'/v1/summary','/v1/connect'}: raise Rejected(404,'경로를 찾지 못했습니다.')
+                if self.path not in {'/v1/summary','/v1/connect','/v1/contest-refresh'}: raise Rejected(404,'경로를 찾지 못했습니다.')
                 service.authorize(self.headers.get('Authorization',''))
                 if self.path=='/v1/connect': return self.reply(200,{'ok':True})
+                if self.path=='/v1/contest-refresh' and contests:
+                    contests.refresh();return self.reply(202,contests.view())
                 try: size=int(self.headers.get('Content-Length','0'))
                 except ValueError: size=0
                 if not 1<=size<=4096 or self.headers.get('Content-Type','').split(';')[0]!='application/json':
@@ -90,9 +93,11 @@ def handler_for(service, origins):
     return Handler
 
 def main():
+    from .contests import ContestCatalogue
     data=json.loads((ROOT/'docs/data.json').read_text(encoding='utf-8'))
     service=SummaryService(data['items'],os.environ.get('SUMMARY_ACCESS_TOKEN',''),daily_limit=int(os.environ.get('DAILY_SUMMARY_LIMIT','100')))
     origins=set(os.environ.get('ALLOWED_ORIGINS','https://seonyoungyoo16.github.io').split(','))
-    ThreadingHTTPServer(('0.0.0.0',int(os.environ.get('PORT','8781'))),handler_for(service,origins)).serve_forever()
+    contests=ContestCatalogue(json.loads((ROOT/'docs/contests.json').read_text(encoding='utf-8')))
+    ThreadingHTTPServer(('0.0.0.0',int(os.environ.get('PORT','8781'))),handler_for(service,origins,contests)).serve_forever()
 
 if __name__=='__main__': main()

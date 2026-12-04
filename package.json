@@ -1,1 +1,1 @@
-{"private":true,"type":"module","scripts":{"test":"node --test tests/catalog.test.js"}}
+{"private":true,"type":"module","scripts":{"test":"node --test tests/catalog.test.js tests/contest.test.js"}}
