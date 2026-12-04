@@ -12,8 +12,36 @@ from backend.server import SummaryService,handler_for as public_handler
 
 ROW={'name':'검증용 AI 공모전','source':'위비티','sourceUrl':'https://www.wevity.com/?mode=contest&c=find&idx=12345','start':'2026-01-01','end':'2099-01-30','listedOpen':True,'aiRelated':True,'poster':None}
 SEED={'results':{'wevity':{'contests':[ROW],'state':'ok'}}}
+CURATED={**ROW,'name':'사랑의열매 배분사업 아이디어 공모전','source':'사랑의열매','organizer':'사회복지공동모금회','sourceUrl':'https://www.chest-contest.co.kr/info.asp','homepage':'https://www.chest-contest.co.kr/','aiRelated':False}
 
 class UnitTests(unittest.TestCase):
+    def test_curated_non_ai_contest_survives_refresh_and_restart(self):
+        seed={**json.loads(json.dumps(SEED)),'curatedContests':[CURATED]}
+        board=ContestCatalogue(seed,collector=lambda *_:Collection())
+        board.collect()
+        view=board.view()
+        self.assertEqual([r['sourceUrl'] for r in view['contests']],[CURATED['sourceUrl']])
+        self.assertFalse(view['contests'][0]['aiRelated'])
+        self.assertEqual(next(s for s in view['sources'] if s['name']=='사랑의열매')['count'],1)
+        self.assertEqual(ContestCatalogue(seed).view()['contests'][0]['sourceUrl'],CURATED['sourceUrl'])
+    def test_curated_expiry_deduplication_and_private_fields(self):
+        row={**CURATED,'end':'2026-12-06','participation':{'status':'submitted'},'token':'fixture-secret'}
+        seed={**SEED,'curatedContests':[row,row]}
+        board=ContestCatalogue(seed,now=lambda:datetime(2026,12,5,tzinfo=SEOUL))
+        current=[r for r in board.view()['contests'] if r['sourceUrl']==row['sourceUrl']]
+        self.assertEqual(len(current),1);self.assertNotIn('participation',current[0]);self.assertNotIn('token',current[0])
+        board.now=lambda:datetime(2026,12,7,tzinfo=SEOUL)
+        self.assertNotIn(row['sourceUrl'],[r['sourceUrl'] for r in board.view()['contests']])
+    def test_published_curated_entry_matches_static_and_api_views(self):
+        seed=json.loads((Path(__file__).parent.parent/'docs/contests.json').read_text(encoding='utf-8'))
+        curated=seed['curatedContests']
+        self.assertEqual(len(curated),1);self.assertFalse(curated[0]['aiRelated'])
+        self.assertEqual(curated[0]['end'],'2027-01-15')
+        for row in curated:
+            self.assertEqual(row,public_row(row))
+            self.assertTrue(any(r['sourceUrl']==row['sourceUrl'] for r in seed['view']['contests']))
+            view=ContestCatalogue(seed,now=lambda:datetime(2026,12,5,tzinfo=SEOUL)).view()
+            self.assertTrue(any(r['sourceUrl']==row['sourceUrl'] for r in view['contests']))
     def test_acceptance_boundary(self):
         now=datetime(2026,12,4,12,tzinfo=SEOUL)
         self.assertTrue(is_accepting(ROW,now))
@@ -69,6 +97,21 @@ class PcHttpIntegrationTests(unittest.TestCase):
         self.assertEqual(self.request('/v1/secret')[0],404)
         status,body,headers=self.request('/v1/connect',{})
         self.assertEqual(status,200);self.assertTrue(body['ok']);self.assertEqual(headers['Access-Control-Allow-Origin'],ORIGIN)
+    def test_curated_contest_http_to_submitted_journal_and_native_contract(self):
+        board=ContestCatalogue({**json.loads(json.dumps(SEED)),'curatedContests':[CURATED]})
+        self.catalogue.value=board.view()
+        status,value,_=self.request('/v1/participation',{'sourceUrl':CURATED['sourceUrl'],'status':'submitted'})
+        self.assertEqual(status,202)
+        self.store.sync_once()
+        self.assertEqual(self.client.sent[0]['status'],'submitted')
+        self.assertEqual(self.client.sent[0]['deadline']['date'],CURATED['end'])
+        persisted=ParticipationBoard(self.temp.name,client=self.client)
+        try:self.assertEqual(persisted.view()['records'][0]['status'],'submitted')
+        finally:persisted.close()
+        status,value,_=self.request('/v1/board')
+        row=next(r for r in value['contests'] if r['sourceUrl']==CURATED['sourceUrl'])
+        self.assertEqual(row['participation']['syncState'],'synced')
+        self.assertNotIn('participation',next(r for r in board.view()['contests'] if r['sourceUrl']==CURATED['sourceUrl']))
     def test_browser_http_to_journal_to_ticktick_contract(self):
         body={'sourceUrl':ROW['sourceUrl'],'status':'participating','preparationStart':'2099-01-29T10:00','workMinutes':60}
         status,value,_=self.request('/v1/participation',body);self.assertEqual(status,202)
