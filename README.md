@@ -4,6 +4,8 @@
 
 기존 금융 주소는 루트에 유지하며 AI 공모전은 `contests/`에서 엽니다. 공모전 공개 목록만 클라우드에서 수집합니다. 본인용 연결 코드가 있어야 수집 새로고침을 시작할 수 있습니다. 실패한 출처는 이전 접수 중 공고와 실패 상태를 표시합니다.
 
+공모전 정기 수집: `.github/workflows/contest-collect.yml`이 매일 07:00(한국 시각)에 `python -m backend.collect_daily`로 5개 출처를 수집하고, 테스트를 통과하면 `docs/contests.json`을 main에 커밋합니다. Actions 화면의 Run workflow로 수동 실행할 수도 있습니다. 모든 출처가 실패하거나 새로 수집한 것이 없으면 기존 파일을 유지합니다. 서버는 시작할 때와 3시간마다 `CONTEST_SEED_URL`(기본: main의 raw `docs/contests.json`)을 읽어 더 최근 수집본으로 바꾸며, 진행 중인 수동 수집은 덮어쓰지 않습니다. 브라우저는 서버 목록과 Pages의 `contests.json` 중 `collectedAt`이 더 최근인 것을 표시합니다. 수집 중에 다시 새로고침하면 서버가 409로 알리고 화면에 '이미 수집 중' 안내를 표시합니다.
+
 직접 추가한 공모전의 공개 정보는 `docs/contests.json`의 `curatedContests`에 보관합니다. 자동 수집의 AI 주제 선별과 별도로 목록에 포함하며 수집 새로고침·서버 재시작 후에도 유지합니다. 접수 종료 판단과 PC 참가 저장은 기존 공모전과 같은 경로를 사용합니다. 참가 상태는 이 공개 목록에 포함하지 않습니다.
 
 개인 참가·준비 일정은 PC의 기존 SQLite와 TickTick Local을 사용합니다. `start-pc.cmd`로 루프백 연결 프로그램을 실행한 뒤 사이트의 ‘이 PC 연결’을 사용합니다. 브라우저가 로컬 네트워크 권한을 요청하면 해당 사이트에 허용해야 합니다. PC 연결이 없어도 공개 조회는 가능합니다. 개인 설정 저장은 연결 중에만 가능하며, 앱이 닫혔을 때 이미 PC에 저장한 변경은 기존 대기열에 남습니다.
@@ -20,4 +22,4 @@ GitHub Pages는 `docs/`를 게시합니다. 금융 자료는 2026-12-04에 내�
 
 검증: Windows에서 `powershell -NoProfile -ExecutionPolicy Bypass -File verify.ps1`. 브라우저 통합 검증은 Playwright와 Edge가 있는 환경에서 `tests/browser_check.py`를 실행합니다. 이 검증은 모델 응답만 제어된 응답으로 대체하고 실제 브라우저의 페이지 이동·저장·재방문을 확인합니다.
 
-비밀정보와 로컬 앱 데이터는 저장소에 포함하지 않습니다. GitHub 작업은 연결된 TaskDesk 카드에서 진행합니다. 배포 범위와 복구 기준은 DEPLOYMENT.md에 있습니다.
+비밀정보와 로컬 앱 데이터는 저장소에 포함하지 않습니다. 배포 범위와 복구 기준은 DEPLOYMENT.md에 있습니다.

@@ -22,6 +22,17 @@ def public_row(row):
             except ValueError:result[key]=None
     return result
 
+def collected_at(results):
+    """Latest source collection time; the freshness key for published snapshots."""
+    times=[]
+    for saved in (results or {}).values():
+        try:times.append(datetime.fromisoformat(saved['collected_at']))
+        except (KeyError,TypeError,ValueError):pass
+    return max(times) if times else None
+
+def valid_results(results):
+    return isinstance(results,dict) and all(isinstance(saved,dict) and isinstance(saved.get('contests',[]),list) and all(isinstance(row,dict) for row in saved.get('contests',[])) for saved in results.values())
+
 class ContestCatalogue:
     def __init__(self, seed, *, collector=collect_source, now=lambda:datetime.now(SEOUL), cooldown=0):
         self.results=seed['results'];self.collector=collector;self.now=now;self.cooldown=cooldown
@@ -40,7 +51,22 @@ class ContestCatalogue:
         for index,name in enumerate(dict.fromkeys(row.get('source','공모전') for row in self.curated)):
             records=[row for row in self.curated if row.get('source','공모전')==name]
             sources.append({'key':f'curated-{index}','name':name,'url':records[0].get('homepage') or records[0]['sourceUrl'],'count':sum(is_accepting(row,now) for row in records),'state':'ok','message':None,'collected_at':None})
-        return {'sources':sources,'contests':group_contests(rows,now),'today':now.date().isoformat(),'running':running,'ticktick':{'connected':False,'checked':True,'pending':0},'pcConnected':False}
+        latest=collected_at(self.results)
+        return {'sources':sources,'contests':group_contests(rows,now),'today':now.date().isoformat(),'collectedAt':latest.isoformat(timespec='seconds') if latest else None,'running':running,'ticktick':{'connected':False,'checked':True,'pending':0},'pcConnected':False}
+    def snapshot(self):
+        """Public seed file: raw source results, a ready view, and curated entries."""
+        with self.lock:results=json.loads(json.dumps(self.results,ensure_ascii=False))
+        return {'results':results,'view':self.view(),'curatedContests':[dict(row) for row in self.curated]}
+    def adopt(self, seed):
+        """Take a newer published snapshot (e.g. the scheduled collection). Never interrupts a running refresh."""
+        results=seed.get('results') if isinstance(seed,dict) else None
+        if not valid_results(results):return False
+        results={key:{**saved,'contests':[row for original in saved.get('contests',[]) if (row:=public_row(original)).get('sourceUrl')]} for key,saved in results.items() if key in SOURCES}
+        with self.lock:
+            if self.running:return False
+            mine,theirs=collected_at(self.results),collected_at(results)
+            if theirs is None or (mine is not None and theirs<=mine):return False
+            self.results=results;return True
     def refresh(self):
         with self.lock:
             if self.running:return False

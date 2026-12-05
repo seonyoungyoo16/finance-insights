@@ -6,9 +6,29 @@ from pathlib import Path
 import threading
 from datetime import datetime, timezone
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
-from .provider import fetch_body, summarize
+from time import sleep
+from urllib.request import ProxyHandler, Request, build_opener
+from .provider import NoRedirect, fetch_body, summarize
 
 ROOT=Path(__file__).resolve().parent.parent
+# The daily collection commits this file; raw GitHub serves it without waiting for a Pages build.
+PUBLISHED_CONTESTS='https://raw.githubusercontent.com/seonyoungyoo16/finance-insights/main/docs/contests.json'
+SEED_LIMIT=4*1024*1024
+
+def fetch_seed(url):
+    with build_opener(ProxyHandler({}),NoRedirect()).open(Request(url,headers={'User-Agent':'ContestBoard/0.1'}),timeout=15) as response:
+        raw=response.read(SEED_LIMIT+1)
+    if len(raw)>SEED_LIMIT: raise ValueError('Published contest list is too large')
+    return json.loads(raw)
+
+def follow_published(contests, url, *, fetch=fetch_seed, interval=3*3600, rounds=None):
+    """Adopt newer scheduled collections so a long-running or restarted server is not stuck on its image."""
+    count=0
+    while rounds is None or count<rounds:
+        try: contests.adopt(fetch(url))
+        except (OSError,ValueError): pass
+        count+=1
+        if rounds is None or count<rounds: sleep(interval)
 
 class Rejected(Exception):
     def __init__(self,status,message): self.status,self.message=status,message
@@ -80,7 +100,9 @@ def handler_for(service, origins, contests=None):
                 service.authorize(self.headers.get('Authorization',''))
                 if self.path=='/v1/connect': return self.reply(200,{'ok':True})
                 if self.path=='/v1/contest-refresh' and contests:
-                    contests.refresh();return self.reply(202,contests.view())
+                    if contests.refresh(): return self.reply(202,contests.view())
+                    message='이미 공모전을 수집하고 있습니다. 끝나면 목록이 자동으로 갱신됩니다.' if contests.view()['running'] else '방금 수집을 마쳤습니다. 잠시 후 다시 시도해 주세요.'
+                    return self.reply(409,{**contests.view(),'error':message})
                 try: size=int(self.headers.get('Content-Length','0'))
                 except ValueError: size=0
                 if not 1<=size<=4096 or self.headers.get('Content-Type','').split(';')[0]!='application/json':
@@ -98,6 +120,8 @@ def main():
     service=SummaryService(data['items'],os.environ.get('SUMMARY_ACCESS_TOKEN',''),daily_limit=int(os.environ.get('DAILY_SUMMARY_LIMIT','100')))
     origins=set(os.environ.get('ALLOWED_ORIGINS','https://seonyoungyoo16.github.io').split(','))
     contests=ContestCatalogue(json.loads((ROOT/'docs/contests.json').read_text(encoding='utf-8')))
+    published=os.environ.get('CONTEST_SEED_URL',PUBLISHED_CONTESTS)
+    if published: threading.Thread(target=follow_published,args=(contests,published),daemon=True).start()
     ThreadingHTTPServer(('0.0.0.0',int(os.environ.get('PORT','8781'))),handler_for(service,origins,contests)).serve_forever()
 
 if __name__=='__main__': main()
