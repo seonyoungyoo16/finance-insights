@@ -47,31 +47,10 @@
       ],
       "state": "ok",
       "message": null,
-      "collected_at": "2026-12-05T23:59:24+09:00"
+      "collected_at": "2026-12-06T12:08:43+09:00"
     },
     "contestkorea": {
       "contests": [
-        {
-          "name": "제1회 CLIIP AI 웹툰 영상화 공모전",
-          "category": "미술•디자인•웹툰",
-          "audience": "누구나 , 유치원 , 초등학생 , 중학생 , 고등학생 , 대학생 , 대학원생 , 일반인 , 외국인",
-          "organizer": "CLIIP/CLIIP WEBTOON",
-          "sponsor": null,
-          "start": "2026-11-03",
-          "end": "2026-12-05",
-          "opensAt": null,
-          "closesAt": null,
-          "total": null,
-          "totalAmount": null,
-          "first": "100만원",
-          "firstAmount": 1000000,
-          "homepage": "http://cliip.co.kr/",
-          "source": "콘테스트코리아",
-          "sourceUrl": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202611030051",
-          "aiRelated": true,
-          "listedOpen": true,
-          "poster": "https://www.contestkorea.com/admincenter/files/meet/202611031952519546171.jpg"
-        },
         {
           "name": "AI활용 전력설비 정비 및 안전지원 서비스 아이디어 공모전",
           "category": "아이디어•건축•창업",
@@ -1083,7 +1062,7 @@
       ],
       "state": "ok",
       "message": null,
-      "collected_at": "2026-12-06T00:06:01+09:00"
+      "collected_at": "2026-12-06T12:14:02+09:00"
     },
     "wevity": {
       "contests": [
@@ -1762,10 +1741,52 @@
       ],
       "state": "ok",
       "message": null,
-      "collected_at": "2026-12-06T00:10:53+09:00"
+      "collected_at": "2026-12-06T12:17:52+09:00"
     },
     "allforyoung": {
       "contests": [
+        {
+          "name": "VIVID RE : PLAY - 총상금 2천만원 AI 영상 창작 공모전",
+          "category": "IT/AI/데이터, 사진/영상/UCC",
+          "audience": "AI 영상 창작에 관심 있는 누구나",
+          "organizer": "ARKAIN / VIVID",
+          "sponsor": null,
+          "start": "2026-10-30",
+          "end": "2026-12-13",
+          "opensAt": null,
+          "closesAt": null,
+          "total": "2천만원",
+          "totalAmount": 20000000,
+          "first": "500만원",
+          "firstAmount": 5000000,
+          "homepage": "https://vivid.ing/contest/?utm_source=yojeumgeotdeul&utm_medium=referral&utm_campaign=vivid_contest_open&utm_content=maycan",
+          "source": "요즘것들",
+          "sourceUrl": "https://www.allforyoung.com/posts/89390",
+          "aiRelated": true,
+          "listedOpen": false,
+          "poster": "https://cdn.allforyoung.com/media/thumbnails/2026/10/29/efcaf7be2f7f422696ab3f877a7bceaf.webp"
+        },
+        {
+          "name": "「2026 비 마이 에이전트(Be My Agent) 공모전」 (선착순 마감에 따른 모집 조기종료)",
+          "category": "과학/공학, IT/AI/데이터",
+          "audience": null,
+          "organizer": "과학기술정보통신부 · NIA(한국지능정보사회진흥원) / 카카오",
+          "sponsor": null,
+          "start": "2026-11-27",
+          "end": "2026-12-11",
+          "opensAt": null,
+          "closesAt": null,
+          "total": "4,000만 원",
+          "totalAmount": 40000000,
+          "first": null,
+          "firstAmount": null,
+          "homepage": "https://aifactory.space/ko/competitions/9323",
+          "source": "요즘것들",
+          "sourceUrl": "https://www.allforyoung.com/posts/90876",
+          "aiRelated": true,
+          "listedOpen": false,
+          "poster": "https://cdn.allforyoung.com/media/thumbnails/2026/11/27/b88287b6843642188ebdb306c1f170e9.webp"
+        },
         {
           "name": "2026 지역 중소기업 숏폼 영상 공모전",
           "category": "IT/AI/데이터, 사진/영상/UCC",
@@ -2294,7 +2315,7 @@
       ],
       "state": "ok",
       "message": null,
-      "collected_at": "2026-12-06T00:12:11+09:00"
+      "collected_at": "2026-12-06T12:19:10+09:00"
     },
     "thinkcontest": {
       "contests": [
@@ -3750,7 +3771,7 @@
       ],
       "state": "ok",
       "message": null,
-      "collected_at": "2026-12-06T00:22:11+09:00"
+      "collected_at": "2026-12-06T12:28:33+09:00"
     }
   },
   "view": {
@@ -3762,7 +3783,7 @@
         "count": 2,
         "state": "ok",
         "message": null,
-        "collected_at": "2026-12-05T23:59:24+09:00"
+        "collected_at": "2026-12-06T12:08:43+09:00"
       },
       {
         "key": "contestkorea",
@@ -3771,7 +3792,7 @@
         "count": 48,
         "state": "ok",
         "message": null,
-        "collected_at": "2026-12-06T00:06:01+09:00"
+        "collected_at": "2026-12-06T12:14:02+09:00"
       },
       {
         "key": "wevity",
@@ -3780,16 +3801,16 @@
         "count": 32,
         "state": "ok",
         "message": null,
-        "collected_at": "2026-12-06T00:10:53+09:00"
+        "collected_at": "2026-12-06T12:17:52+09:00"
       },
       {
         "key": "allforyoung",
         "name": "요즘것들",
         "url": "https://www.allforyoung.com/posts/contest",
-        "count": 25,
+        "count": 27,
         "state": "ok",
         "message": null,
-        "collected_at": "2026-12-06T00:12:11+09:00"
+        "collected_at": "2026-12-06T12:19:10+09:00"
       },
       {
         "key": "thinkcontest",
@@ -3798,7 +3819,7 @@
         "count": 69,
         "state": "ok",
         "message": null,
-        "collected_at": "2026-12-06T00:22:11+09:00"
+        "collected_at": "2026-12-06T12:28:33+09:00"
       },
       {
         "key": "curated-0",
@@ -3874,6 +3895,11 @@
             "source": "대티즌",
             "url": "https://www.detizen.com/contests/2026-vivid-contest",
             "title": "VIVID RE: PLAY AI 영상 창작 공모전"
+          },
+          {
+            "source": "요즘것들",
+            "url": "https://www.allforyoung.com/posts/89390",
+            "title": "VIVID RE : PLAY - 총상금 2천만원 AI 영상 창작 공모전"
           },
           {
             "source": "씽굿",
@@ -4128,6 +4154,11 @@
             "source": "콘테스트코리아",
             "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202611270025",
             "title": "「2026 비 마이 에이전트(Be My Agent) 공모전」"
+          },
+          {
+            "source": "요즘것들",
+            "url": "https://www.allforyoung.com/posts/90876",
+            "title": "「2026 비 마이 에이전트(Be My Agent) 공모전」 (선착순 마감에 따른 모집 조기종료)"
           },
           {
             "source": "씽굿",
@@ -7456,7 +7487,7 @@
       }
     ],
     "today": "2026-12-06",
-    "collectedAt": "2026-12-06T00:22:11+09:00",
+    "collectedAt": "2026-12-06T12:28:33+09:00",
     "running": false,
     "ticktick": {
       "connected": false,
