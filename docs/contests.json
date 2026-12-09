@@ -68,7 +68,7 @@
       ],
       "state": "ok",
       "message": null,
-      "collected_at": "2026-12-08T16:32:24+09:00"
+      "collected_at": "2026-12-09T15:35:59+09:00"
     },
     "contestkorea": {
       "contests": [
@@ -428,6 +428,27 @@
           "aiRelated": true,
           "listedOpen": true,
           "poster": "https://www.contestkorea.com/admincenter/files/meet/202611191818375892950.png"
+        },
+        {
+          "name": "수능 영어 부스터 AI영상 공모전",
+          "category": "사진•영상•영화제",
+          "audience": "중학생 , 고등학생 , 일반인 , 해당자 ▶ ( 만 14세 이상 )",
+          "organizer": "YBM",
+          "sponsor": null,
+          "start": "2026-11-26",
+          "end": "2026-12-20",
+          "opensAt": null,
+          "closesAt": null,
+          "total": "500만 원",
+          "totalAmount": 5000000,
+          "first": "100만 원",
+          "firstAmount": 1000000,
+          "homepage": "http://www.ybmbooksam.com/html/event/booster_ai_2027/index.html?eventSeq=10116",
+          "source": "콘테스트코리아",
+          "sourceUrl": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612010008",
+          "aiRelated": true,
+          "listedOpen": true,
+          "poster": "https://www.contestkorea.com/admincenter/files/meet/202612082259155167554.jpg"
         },
         {
           "name": "[매일경제] 매경 AladdinX AI 창업경진대회",
@@ -871,6 +892,27 @@
           "poster": "https://www.contestkorea.com/admincenter/files/meet/202612042216214938490.jpg"
         },
         {
+          "name": "2027 Beyond Your Imagination AI 숏폼 콘테스트",
+          "category": "사진•영상•영화제",
+          "audience": "대학생 , 대학원생 , 일반인",
+          "organizer": "아도바주식회사, 텐센트클라우드/아도바주식회사",
+          "sponsor": null,
+          "start": "2026-12-09",
+          "end": "2027-01-10",
+          "opensAt": null,
+          "closesAt": null,
+          "total": null,
+          "totalAmount": null,
+          "first": "200만원",
+          "firstAmount": 2000000,
+          "homepage": "http://aigc.adobaro.com/events/guide",
+          "source": "콘테스트코리아",
+          "sourceUrl": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612090001",
+          "aiRelated": true,
+          "listedOpen": true,
+          "poster": "https://www.contestkorea.com/admincenter/files/meet/202612090930383733328.png"
+        },
+        {
           "name": "제 6회 WONDERCHILD 창의발명대회",
           "category": "학문•과학•IT",
           "audience": "유치원 , 초등학생 , 중학생",
@@ -1083,7 +1125,7 @@
       ],
       "state": "ok",
       "message": null,
-      "collected_at": "2026-12-08T16:37:54+09:00"
+      "collected_at": "2026-12-09T15:42:56+09:00"
     },
     "wevity": {
       "contests": [
@@ -1151,6 +1193,69 @@
           "poster": "https://www.wevity.com/upload/contest/20261021024150_f66358e3.jpg"
         },
         {
+          "name": "[내셔널지오그래픽 어패럴] 신학기 백팩 고등학생 숏폼 공모전",
+          "category": "광고/마케팅",
+          "audience": "청소년",
+          "organizer": "더네이쳐홀딩스",
+          "sponsor": null,
+          "start": "2026-12-07",
+          "end": "2026-12-20",
+          "opensAt": null,
+          "closesAt": null,
+          "total": "다양한 혜택",
+          "totalAmount": null,
+          "first": null,
+          "firstAmount": null,
+          "homepage": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112798",
+          "source": "위비티",
+          "sourceUrl": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=1&ix=112798",
+          "aiRelated": true,
+          "listedOpen": true,
+          "poster": "https://www.wevity.com/upload/contest/20261209133817_a06a84d6.jpg"
+        },
+        {
+          "name": "2026 호서대학교 지역문제 해결 청년창업 리빙랩 참여자 모집",
+          "category": "취업/창업",
+          "audience": "일반인, 대학생",
+          "organizer": "교육부, 중소벤처기업부, 충청남도, 한국연구재단, 충남앵커센터, 창업진흥원 / 호서대학교 앵커사업단, 호서대학교 창업중심대학사업단",
+          "sponsor": null,
+          "start": "2026-12-07",
+          "end": "2026-12-20",
+          "opensAt": null,
+          "closesAt": null,
+          "total": "다양한 혜택",
+          "totalAmount": null,
+          "first": null,
+          "firstAmount": null,
+          "homepage": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112791",
+          "source": "위비티",
+          "sourceUrl": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=2&ix=112791",
+          "aiRelated": true,
+          "listedOpen": true,
+          "poster": "https://www.wevity.com/upload/contest/20261209123031_bef59a0d.jpg"
+        },
+        {
+          "name": "봄날엔 Ai런 맛 어때 공모전",
+          "category": "영상/UCC/사진",
+          "audience": "일반인, 대학생, 청소년, 기타",
+          "organizer": "봄날엔",
+          "sponsor": null,
+          "start": "2026-12-07",
+          "end": "2026-12-31",
+          "opensAt": null,
+          "closesAt": null,
+          "total": "1천만원이하",
+          "totalAmount": 10000000,
+          "first": "200만원",
+          "firstAmount": 2000000,
+          "homepage": "https://www.instagram.com/bomnaln_official/p/DgpDqkCkxh_/",
+          "source": "위비티",
+          "sourceUrl": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=2&ix=112785",
+          "aiRelated": true,
+          "listedOpen": true,
+          "poster": "https://www.wevity.com/upload/contest/20261208204235_d7b2681a.jpg"
+        },
+        {
           "name": "[자뎅] 2026 까페모리 대학생 말차 숏폼 영상 공모전",
           "category": "영상/UCC/사진",
           "audience": "대학생, 기타",
@@ -1166,7 +1271,7 @@
           "firstAmount": null,
           "homepage": "http://www.jardin.co.kr/main/",
           "source": "위비티",
-          "sourceUrl": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=1&ix=112771",
+          "sourceUrl": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=2&ix=112771",
           "aiRelated": true,
           "listedOpen": true,
           "poster": "https://www.wevity.com/upload/contest/20261208135757_743a7d32.jpg"
@@ -1187,7 +1292,7 @@
           "firstAmount": 1000000,
           "homepage": "https://www.g-riseon.or.kr/71/A06001/apply.do?q=YWN0JTNEdmlldyUyNnNjaF9jYXRlMSUzREEwNjAwMSUyNnNlcSUzRDk0",
           "source": "위비티",
-          "sourceUrl": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=1&ix=112766",
+          "sourceUrl": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=2&ix=112766",
           "aiRelated": true,
           "listedOpen": true,
           "poster": "https://www.wevity.com/upload/contest/20261207211258_3027cf1f.jpg"
@@ -1229,10 +1334,31 @@
           "firstAmount": 1000000,
           "homepage": "https://www.zenprep.io/challenge",
           "source": "위비티",
-          "sourceUrl": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=2&ix=112736",
+          "sourceUrl": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=3&ix=112736",
           "aiRelated": true,
           "listedOpen": true,
           "poster": "https://www.wevity.com/upload/contest/20261204183813_56428969.jpg"
+        },
+        {
+          "name": "2027 Beyond Your Imagination AI 숏폼 콘테스트",
+          "category": "영상/UCC/사진",
+          "audience": "일반인, 대학생, 기타",
+          "organizer": "아도바",
+          "sponsor": null,
+          "start": "2026-12-09",
+          "end": "2027-01-10",
+          "opensAt": null,
+          "closesAt": null,
+          "total": "1천만원이하",
+          "totalAmount": 10000000,
+          "first": "200만원",
+          "firstAmount": 2000000,
+          "homepage": "https://aigc.adobaro.com/events",
+          "source": "위비티",
+          "sourceUrl": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=3&ix=112723",
+          "aiRelated": true,
+          "listedOpen": true,
+          "poster": "https://www.wevity.com/upload/contest/20261208210958_f91560b5.jpg"
         },
         {
           "name": "CUBE 2027(CUrieus Biosimulation Exercise) AI 신약 설계 공모전",
@@ -1271,7 +1397,7 @@
           "firstAmount": null,
           "homepage": "https://kiwiwebtoon.com/notices/ab538cec-81ae-413d-95f1-1937a05982ab?from=wevity",
           "source": "위비티",
-          "sourceUrl": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=3&ix=112693",
+          "sourceUrl": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=4&ix=112693",
           "aiRelated": true,
           "listedOpen": true,
           "poster": "https://www.wevity.com/upload/contest/20261203150738_593551a3.jpg"
@@ -1292,7 +1418,7 @@
           "firstAmount": 2000000,
           "homepage": "https://smartstore.naver.com/dermadry",
           "source": "위비티",
-          "sourceUrl": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=3&ix=112685",
+          "sourceUrl": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=4&ix=112685",
           "aiRelated": true,
           "listedOpen": true,
           "poster": "https://www.wevity.com/upload/contest/20261202160357_9b4cabbb.jpg"
@@ -1334,7 +1460,7 @@
           "firstAmount": 1000000,
           "homepage": "https://www.ybmbooksam.com/s/i8g",
           "source": "위비티",
-          "sourceUrl": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=4&ix=112629",
+          "sourceUrl": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=5&ix=112629",
           "aiRelated": true,
           "listedOpen": true,
           "poster": "https://www.wevity.com/upload/contest/20261130142628_3795caa5.jpg"
@@ -1424,27 +1550,6 @@
           "poster": "https://www.wevity.com/upload/contest/20261126233839_57563bb0.jpg"
         },
         {
-          "name": "제1회 AI 영상 공모전 (AI가 상상하는 중국) (내용변경)",
-          "category": "영상/UCC/사진",
-          "audience": "제한없음",
-          "organizer": "공자아카데미㈜ / 서울공자아카데미",
-          "sponsor": "주한중국대사관, (사법)한중문화협력연구원",
-          "start": "2026-11-25",
-          "end": "2026-12-16",
-          "opensAt": null,
-          "closesAt": null,
-          "total": "1천만원이하",
-          "totalAmount": 10000000,
-          "first": "50만원",
-          "firstAmount": 500000,
-          "homepage": "https://www.kongzi.co.kr/?c1=2&c2=1511&uid=1497",
-          "source": "위비티",
-          "sourceUrl": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=6&ix=112528",
-          "aiRelated": true,
-          "listedOpen": true,
-          "poster": "https://www.wevity.com/upload/contest/20261123224713_e43d184d.jpg"
-        },
-        {
           "name": "제1회 서울국제AI광고영상제 (SIADAFF)",
           "category": "광고/마케팅",
           "audience": "일반인, 대학생, 청소년",
@@ -1481,7 +1586,7 @@
           "firstAmount": 2000000,
           "homepage": "https://www.hnedu-contest.co.kr/",
           "source": "위비티",
-          "sourceUrl": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=6&ix=112487",
+          "sourceUrl": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=7&ix=112487",
           "aiRelated": true,
           "listedOpen": true,
           "poster": "https://www.wevity.com/upload/contest/20261120172614_33052976.jpg"
@@ -1523,7 +1628,7 @@
           "firstAmount": 1000000,
           "homepage": "https://bit.ly/4A2mJ2J",
           "source": "위비티",
-          "sourceUrl": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=7&ix=112295",
+          "sourceUrl": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=8&ix=112295",
           "aiRelated": true,
           "listedOpen": true,
           "poster": "https://www.wevity.com/upload/contest/20261110215952_a5bb21a1.jpg"
@@ -1544,7 +1649,7 @@
           "firstAmount": 5000000,
           "homepage": "https://www.kpr.co.kr/praward/",
           "source": "위비티",
-          "sourceUrl": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=7&ix=112293",
+          "sourceUrl": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=8&ix=112293",
           "aiRelated": true,
           "listedOpen": true,
           "poster": "https://www.wevity.com/upload/contest/20261114004223_4d65e7ab.jpg"
@@ -1565,7 +1670,7 @@
           "firstAmount": 2000000,
           "homepage": "https://www.sjcu.ac.kr/aispark/main/index.asp",
           "source": "위비티",
-          "sourceUrl": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=7&ix=112285",
+          "sourceUrl": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=8&ix=112285",
           "aiRelated": true,
           "listedOpen": true,
           "poster": "https://www.wevity.com/upload/contest/20261110165220_e67e6a38.jpg"
@@ -1586,7 +1691,7 @@
           "firstAmount": null,
           "homepage": "https://game.saaskr.com/awards",
           "source": "위비티",
-          "sourceUrl": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=7&ix=112277",
+          "sourceUrl": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=8&ix=112277",
           "aiRelated": true,
           "listedOpen": true,
           "poster": "https://www.wevity.com/upload/contest/20261112210826_79e61e88.jpg"
@@ -1649,7 +1754,7 @@
           "firstAmount": null,
           "homepage": "https://sotong.go.kr/front/epilogue/epilogueNewViewPage.do?menu_id=527&bbs_id=adc1f1357b9341c29b608ef08f46cc4e&pagetype=bbs",
           "source": "위비티",
-          "sourceUrl": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=8&ix=111713",
+          "sourceUrl": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=9&ix=111713",
           "aiRelated": true,
           "listedOpen": true,
           "poster": "https://www.wevity.com/upload/contest/20261021043621_c561cbaf.jpg"
@@ -1712,7 +1817,7 @@
           "firstAmount": 500000,
           "homepage": "https://www.rasara61.com/제6회-플라이하이-ai-패션-디자인-고교-콘테스트/",
           "source": "위비티",
-          "sourceUrl": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=9&ix=110817",
+          "sourceUrl": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=10&ix=110817",
           "aiRelated": true,
           "listedOpen": true,
           "poster": "https://www.wevity.com/upload/contest/20260911001237_5f334724.jpg"
@@ -1741,10 +1846,94 @@
       ],
       "state": "ok",
       "message": null,
-      "collected_at": "2026-12-08T16:42:02+09:00"
+      "collected_at": "2026-12-09T15:48:25+09:00"
     },
     "allforyoung": {
       "contests": [
+        {
+          "name": "VIVID RE : PLAY - 총상금 2천만원 AI 영상 창작 공모전",
+          "category": "IT/AI/데이터, 사진/영상/UCC",
+          "audience": "AI 영상 창작에 관심 있는 누구나",
+          "organizer": "ARKAIN / VIVID",
+          "sponsor": null,
+          "start": "2026-10-30",
+          "end": "2026-12-13",
+          "opensAt": null,
+          "closesAt": null,
+          "total": "2천만원",
+          "totalAmount": 20000000,
+          "first": "500만원",
+          "firstAmount": 5000000,
+          "homepage": "https://vivid.ing/contest/?utm_source=yojeumgeotdeul&utm_medium=referral&utm_campaign=vivid_contest_open&utm_content=maycan",
+          "source": "요즘것들",
+          "sourceUrl": "https://www.allforyoung.com/posts/89390",
+          "aiRelated": true,
+          "listedOpen": false,
+          "poster": "https://cdn.allforyoung.com/media/thumbnails/2026/10/29/efcaf7be2f7f422696ab3f877a7bceaf.webp"
+        },
+        {
+          "name": "[프로그래머스] AI 캠퍼스 오픈 기념 이벤트: 취업 역량(羊) 키우기 (~1/10)",
+          "category": "IT/AI/데이터",
+          "audience": null,
+          "organizer": "프로그래머스",
+          "sponsor": null,
+          "start": "2026-12-09",
+          "end": "2027-01-10",
+          "opensAt": null,
+          "closesAt": null,
+          "total": null,
+          "totalAmount": null,
+          "first": null,
+          "firstAmount": null,
+          "homepage": "https://community.programmers.co.kr/post/14356?utm_source=allforyoung&utm_medium=community&utm_campaign=school_AIcampus_event&utm_content=poster",
+          "source": "요즘것들",
+          "sourceUrl": "https://www.allforyoung.com/posts/91369",
+          "aiRelated": true,
+          "listedOpen": false,
+          "poster": "https://cdn.allforyoung.com/media/thumbnails/2026/12/09/b2bf472c3bbc49978fe878c3077f2108.webp"
+        },
+        {
+          "name": "봄날엔 [봄날엔, Ai런 맛 어때?] 공모전",
+          "category": "미술/디자인/건축, 아이디어/기획",
+          "audience": null,
+          "organizer": "봄날엔",
+          "sponsor": null,
+          "start": "2026-12-07",
+          "end": "2026-12-31",
+          "opensAt": null,
+          "closesAt": null,
+          "total": "400만원",
+          "totalAmount": 4000000,
+          "first": "200만원",
+          "firstAmount": 2000000,
+          "homepage": "https://www.instagram.com/p/DgpDqkCkxh_/?utm_source=ig_web_copy_link&dmpr=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+          "source": "요즘것들",
+          "sourceUrl": "https://www.allforyoung.com/posts/91348",
+          "aiRelated": true,
+          "listedOpen": false,
+          "poster": "https://cdn.allforyoung.com/media/thumbnails/2026/12/08/84b7523ec12f41c4a4a0173fb8439faa.webp"
+        },
+        {
+          "name": "2027 Beyond Your Imagination AI 숏폼 콘테스트",
+          "category": "사진/영상/UCC",
+          "audience": "AI 콘텐츠 제작에 관심 있는 국내 성인 누구나",
+          "organizer": "아도바주식회사, 텐센트클라우드",
+          "sponsor": null,
+          "start": "2026-12-09",
+          "end": "2027-01-10",
+          "opensAt": null,
+          "closesAt": null,
+          "total": null,
+          "totalAmount": null,
+          "first": "200만원",
+          "firstAmount": 2000000,
+          "homepage": "https://aigc.adobaro.com/events",
+          "source": "요즘것들",
+          "sourceUrl": "https://www.allforyoung.com/posts/91297",
+          "aiRelated": true,
+          "listedOpen": false,
+          "poster": "https://cdn.allforyoung.com/media/thumbnails/2026/12/07/0e15c25cabfa4041af119f77ef7e467a.webp"
+        },
         {
           "name": "커뮤니버시티 AI 공모전",
           "category": "아이디어/기획, 사진/영상/UCC",
@@ -1809,27 +1998,6 @@
           "poster": "https://cdn.allforyoung.com/media/thumbnails/2026/12/04/433b222d3f03417fa4365464aebb21f1.webp"
         },
         {
-          "name": "📣 2026 CSU 창업 아이디어 페스티벌에 초대합니다!",
-          "category": "창업/스타트업, IT/AI/데이터",
-          "audience": null,
-          "organizer": "조선대학교 창업지원단(창업성장지원팀)",
-          "sponsor": null,
-          "start": "2026-12-04",
-          "end": "2026-12-08",
-          "opensAt": null,
-          "closesAt": null,
-          "total": null,
-          "totalAmount": null,
-          "first": null,
-          "firstAmount": null,
-          "homepage": "https://www3.chosun.ac.kr",
-          "source": "요즘것들",
-          "sourceUrl": "https://www.allforyoung.com/posts/91203",
-          "aiRelated": true,
-          "listedOpen": false,
-          "poster": "https://cdn.allforyoung.com/media/thumbnails/2026/12/04/1c80a45a1ed649daa225208b98d166e3.webp"
-        },
-        {
           "name": "2026 LangChain Personal Agent Hackathon",
           "category": "과학/공학, 아이디어/기획",
           "audience": null,
@@ -1891,6 +2059,27 @@
           "aiRelated": true,
           "listedOpen": false,
           "poster": "https://cdn.allforyoung.com/media/thumbnails/2026/12/04/acba6f70532f4da0ac45f1509bb46d41.webp"
+        },
+        {
+          "name": "이상한 나라의 백설공주 챕터1 스토리 BGM 공모",
+          "category": "예체능/패션",
+          "audience": null,
+          "organizer": "Sesi Studio · 레몬사운드",
+          "sponsor": null,
+          "start": "2026-11-28",
+          "end": "2026-12-12",
+          "opensAt": null,
+          "closesAt": null,
+          "total": null,
+          "totalAmount": null,
+          "first": null,
+          "firstAmount": null,
+          "homepage": "https://www.lemonsound.co/lemonation/1-bgm-ee94ce44",
+          "source": "요즘것들",
+          "sourceUrl": "https://www.allforyoung.com/posts/91140",
+          "aiRelated": true,
+          "listedOpen": false,
+          "poster": "https://cdn.allforyoung.com/media/thumbnails/2026/12/03/f9c8e41436f54289b74748a21ee54f93.webp"
         },
         {
           "name": "[HACK:ON] AI 게임 해커톤 2026, 로블록스·마인크래프트로 우리 동네 축제 만들기",
@@ -2357,10 +2546,31 @@
       ],
       "state": "ok",
       "message": null,
-      "collected_at": "2026-12-08T16:43:11+09:00"
+      "collected_at": "2026-12-09T15:49:37+09:00"
     },
     "thinkcontest": {
       "contests": [
+        {
+          "name": "[EVENT] 2026 경기콘텐츠진흥원 기관광고 영상 응원 이벤트",
+          "category": "이벤트",
+          "audience": "어린이 초등학생 중학생 고등학생 동 연령대 청소년 대학생 대학원생 일반인 제한 없음",
+          "organizer": "경기콘텐츠진흥원",
+          "sponsor": null,
+          "start": "2026-12-08",
+          "end": "2026-12-13",
+          "opensAt": null,
+          "closesAt": null,
+          "total": null,
+          "totalAmount": null,
+          "first": null,
+          "firstAmount": null,
+          "homepage": "https://www.gcon.or.kr/gcon/main/main.do",
+          "source": "씽굿",
+          "sourceUrl": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113536",
+          "aiRelated": true,
+          "listedOpen": true,
+          "poster": "https://www.thinkcontest.com:443/thinkgood/common/display.do?filepath=contest_poster/image/&filename=012e645bcc414da6b02957f149c6e4c9.png"
+        },
         {
           "name": "곤충요리 숏폼 공모전 코칭가이드",
           "category": "영상/UCC",
@@ -2381,6 +2591,27 @@
           "aiRelated": true,
           "listedOpen": true,
           "poster": "https://www.thinkcontest.com:443/thinkgood/common/display.do?filepath=contest_poster/image/&filename=4eace7b1ba854324931202408a8975ca.jpg"
+        },
+        {
+          "name": "2027 Beyond Your Imagination AI 숏폼 콘테스트",
+          "category": "영상/UCC",
+          "audience": "대학생 대학원생 일반인",
+          "organizer": "아도바 주식회사 / 아도바주식회사, 텐센트클라우드",
+          "sponsor": null,
+          "start": "2026-12-09",
+          "end": "2027-01-10",
+          "opensAt": null,
+          "closesAt": null,
+          "total": null,
+          "totalAmount": null,
+          "first": "200만원",
+          "firstAmount": 2000000,
+          "homepage": "https://aigc.adobaro.com/events",
+          "source": "씽굿",
+          "sourceUrl": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113504",
+          "aiRelated": true,
+          "listedOpen": true,
+          "poster": "https://www.thinkcontest.com:443/thinkgood/common/display.do?filepath=contest_poster/image/&filename=8b7bfc83c36f4f919e069a9bb8430b4a.png"
         },
         {
           "name": "커뮤니버시티 AI 공모전",
@@ -2719,27 +2950,6 @@
           "poster": "https://www.thinkcontest.com:443/thinkgood/common/display.do?filepath=contest_poster/image/&filename=6ab2b27cdda840bb9f47223503b6bb57.jpg"
         },
         {
-          "name": "2026년 전북특별자치도 도민정책 아이디어 공모전",
-          "category": "기획/아이디어",
-          "audience": "어린이 초등학생 중학생 고등학생 동 연령대 청소년 대학생 대학원생 일반인 전북도민",
-          "organizer": "전북연구원",
-          "sponsor": null,
-          "start": "2026-11-18",
-          "end": "2026-12-08",
-          "opensAt": "2026-11-18T00:00:00+09:00",
-          "closesAt": "2026-12-08T18:00:00+09:00",
-          "total": "260만원",
-          "totalAmount": 2600000,
-          "first": null,
-          "firstAmount": null,
-          "homepage": "https://www.jcon.or.kr/board/view.php?nttId=4715&bbsId=BBSMSTR_000000000016&pageId=C000000020",
-          "source": "씽굿",
-          "sourceUrl": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113378",
-          "aiRelated": true,
-          "listedOpen": true,
-          "poster": "https://www.thinkcontest.com:443/thinkgood/common/display.do?filepath=contest_poster/image/&filename=0bd4acdf763d4729b1dd09ebcdacf628.png"
-        },
-        {
           "name": "제1회 선봄 AI 박람회 - AI로 만든 서비스 부업 상품 공모전",
           "category": "기획/아이디어",
           "audience": "어린이 초등학생 중학생 고등학생 동 연령대 청소년 대학생 대학원생 일반인 제한 없음",
@@ -2906,27 +3116,6 @@
           "aiRelated": true,
           "listedOpen": true,
           "poster": "https://www.thinkcontest.com:443/thinkgood/common/display.do?filepath=contest_poster/image/&filename=4edc2b3efe7b475b996a43d28f8b64fb.png"
-        },
-        {
-          "name": "2026 삼색이수 브랜드 홍보 AI 숏폼 영상 공모전",
-          "category": "영상/UCC",
-          "audience": "어린이 초등학생 중학생 고등학생 동 연령대 청소년 대학생 대학원생 일반인 제한 없음",
-          "organizer": "삼색이수상권상인 협동조합",
-          "sponsor": null,
-          "start": "2026-11-25",
-          "end": "2026-12-08",
-          "opensAt": "2026-11-25T00:00:00+09:00",
-          "closesAt": "2026-12-08T23:59:00+09:00",
-          "total": "100만 원",
-          "totalAmount": 1000000,
-          "first": "50만 원",
-          "firstAmount": 500000,
-          "homepage": "https://www.instagram.com/samsaekisu/p/DgJtxU3mQ4M/",
-          "source": "씽굿",
-          "sourceUrl": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113268",
-          "aiRelated": true,
-          "listedOpen": true,
-          "poster": "https://www.thinkcontest.com:443/thinkgood/common/display.do?filepath=contest_poster/image/&filename=51dafa386dfb4ff1aa5f2c5faa27ac2c.png"
         },
         {
           "name": "대구광역시 남구 AI 행정혁신 경진대회",
@@ -3729,7 +3918,7 @@
       ],
       "state": "ok",
       "message": null,
-      "collected_at": "2026-12-08T16:51:42+09:00"
+      "collected_at": "2026-12-09T15:59:21+09:00"
     }
   },
   "view": {
@@ -3741,34 +3930,34 @@
         "count": 3,
         "state": "ok",
         "message": null,
-        "collected_at": "2026-12-08T16:32:24+09:00"
+        "collected_at": "2026-12-09T15:35:59+09:00"
       },
       {
         "key": "contestkorea",
         "name": "콘테스트코리아",
         "url": "https://www.contestkorea.com/sub/list.php?int_gbn=1&Txt_sortkey=a.str_aedate&Txt_sortword=asc",
-        "count": 48,
+        "count": 50,
         "state": "ok",
         "message": null,
-        "collected_at": "2026-12-08T16:37:54+09:00"
+        "collected_at": "2026-12-09T15:42:56+09:00"
       },
       {
         "key": "wevity",
         "name": "위비티",
         "url": "https://www.wevity.com/?c=find&s=1&gub=1&mode=ing",
-        "count": 31,
+        "count": 34,
         "state": "ok",
         "message": null,
-        "collected_at": "2026-12-08T16:42:02+09:00"
+        "collected_at": "2026-12-09T15:48:25+09:00"
       },
       {
         "key": "allforyoung",
         "name": "요즘것들",
         "url": "https://www.allforyoung.com/posts/contest",
-        "count": 29,
+        "count": 33,
         "state": "ok",
         "message": null,
-        "collected_at": "2026-12-08T16:43:11+09:00"
+        "collected_at": "2026-12-09T15:49:37+09:00"
       },
       {
         "key": "thinkcontest",
@@ -3777,7 +3966,7 @@
         "count": 65,
         "state": "ok",
         "message": null,
-        "collected_at": "2026-12-08T16:51:42+09:00"
+        "collected_at": "2026-12-09T15:59:21+09:00"
       },
       {
         "key": "curated-0",
@@ -3901,6 +4090,11 @@
             "source": "대티즌",
             "url": "https://www.detizen.com/contests/2026-vivid-contest",
             "title": "VIVID RE: PLAY AI 영상 창작 공모전"
+          },
+          {
+            "source": "요즘것들",
+            "url": "https://www.allforyoung.com/posts/89390",
+            "title": "VIVID RE : PLAY - 총상금 2천만원 AI 영상 창작 공모전"
           },
           {
             "source": "씽굿",
@@ -4093,6 +4287,11 @@
           {
             "source": "콘테스트코리아",
             "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030910001&str_no=202612030026",
+            "title": "이상한 나라의 백설공주 챕터1 스토리 BGM 공모"
+          },
+          {
+            "source": "요즘것들",
+            "url": "https://www.allforyoung.com/posts/91140",
             "title": "이상한 나라의 백설공주 챕터1 스토리 BGM 공모"
           }
         ]
@@ -4332,7 +4531,7 @@
         "start": "2026-11-25",
         "end": "2026-12-16",
         "opensAt": null,
-        "closesAt": null,
+        "closesAt": "2026-12-16T16:00:00+09:00",
         "total": null,
         "totalAmount": null,
         "first": "50만원",
@@ -4350,13 +4549,13 @@
             "title": "제1회 AI 영상 공모전 「AI가 상상하는 중국」"
           },
           {
-            "source": "위비티",
-            "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=6&ix=112528",
-            "title": "제1회 AI 영상 공모전 (AI가 상상하는 중국) (내용변경)"
-          },
-          {
             "source": "요즘것들",
             "url": "https://www.allforyoung.com/posts/90721",
+            "title": "제1회 AI 영상 공모전 「AI가 상상하는 중국」"
+          },
+          {
+            "source": "씽굿",
+            "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113189",
             "title": "제1회 AI 영상 공모전 「AI가 상상하는 중국」"
           }
         ]
@@ -4417,7 +4616,7 @@
           },
           {
             "source": "위비티",
-            "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=7&ix=112277",
+            "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=8&ix=112277",
             "title": "2026 saaskr 게임 어워드 - AI로 만든 웹게임 연말 시상"
           }
         ]
@@ -4447,6 +4646,39 @@
             "source": "콘테스트코리아",
             "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202611190044",
             "title": "AI 불씨"
+          }
+        ]
+      },
+      {
+        "name": "수능 영어 부스터 AI영상 공모전",
+        "category": "사진•영상•영화제",
+        "audience": "중학생 , 고등학생 , 일반인 , 해당자 ▶ ( 만 14세 이상 )",
+        "organizer": "YBM",
+        "sponsor": null,
+        "start": "2026-11-26",
+        "end": "2026-12-20",
+        "opensAt": null,
+        "closesAt": null,
+        "total": "500만 원",
+        "totalAmount": 5000000,
+        "first": "100만 원",
+        "firstAmount": 1000000,
+        "homepage": "http://www.ybmbooksam.com/html/event/booster_ai_2027/index.html?eventSeq=10116",
+        "source": "콘테스트코리아",
+        "sourceUrl": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612010008",
+        "aiRelated": true,
+        "listedOpen": true,
+        "poster": "https://www.contestkorea.com/admincenter/files/meet/202612082259155167554.jpg",
+        "sourceLinks": [
+          {
+            "source": "콘테스트코리아",
+            "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612010008",
+            "title": "수능 영어 부스터 AI영상 공모전"
+          },
+          {
+            "source": "위비티",
+            "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=5&ix=112629",
+            "title": "[YBM] 수능 영어 부스터 AI영상 공모전"
           }
         ]
       },
@@ -4539,7 +4771,7 @@
           },
           {
             "source": "위비티",
-            "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=3&ix=112685",
+            "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=4&ix=112685",
             "title": "더마드라이 AI디어 영상 광고 공모전"
           },
           {
@@ -4577,7 +4809,7 @@
           },
           {
             "source": "위비티",
-            "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=1&ix=112766",
+            "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=2&ix=112766",
             "title": "커뮤니버시티 AI 공모전 (우리 삶 속의 열린 대학, AI로 보고 듣고 디자인 하다)"
           }
         ]
@@ -4610,7 +4842,7 @@
           },
           {
             "source": "위비티",
-            "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=9&ix=110817",
+            "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=10&ix=110817",
             "title": "제6회 플라이하이 AI 패션 디자인 고교 콘테스트"
           }
         ]
@@ -5111,6 +5343,34 @@
         ]
       },
       {
+        "name": "2027 Beyond Your Imagination AI 숏폼 콘테스트",
+        "category": "사진•영상•영화제",
+        "audience": "대학생 , 대학원생 , 일반인",
+        "organizer": "아도바주식회사, 텐센트클라우드/아도바주식회사",
+        "sponsor": null,
+        "start": "2026-12-09",
+        "end": "2027-01-10",
+        "opensAt": null,
+        "closesAt": null,
+        "total": null,
+        "totalAmount": null,
+        "first": "200만원",
+        "firstAmount": 2000000,
+        "homepage": "http://aigc.adobaro.com/events/guide",
+        "source": "콘테스트코리아",
+        "sourceUrl": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612090001",
+        "aiRelated": true,
+        "listedOpen": true,
+        "poster": "https://www.contestkorea.com/admincenter/files/meet/202612090930383733328.png",
+        "sourceLinks": [
+          {
+            "source": "콘테스트코리아",
+            "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612090001",
+            "title": "2027 Beyond Your Imagination AI 숏폼 콘테스트"
+          }
+        ]
+      },
+      {
         "name": "제6회 WONDERCHILD 창의발명대회",
         "category": "과학/공학",
         "audience": "청소년, 어린이",
@@ -5464,6 +5724,90 @@
         ]
       },
       {
+        "name": "[내셔널지오그래픽 어패럴] 신학기 백팩 고등학생 숏폼 공모전",
+        "category": "광고/마케팅",
+        "audience": "청소년",
+        "organizer": "더네이쳐홀딩스",
+        "sponsor": null,
+        "start": "2026-12-07",
+        "end": "2026-12-20",
+        "opensAt": null,
+        "closesAt": null,
+        "total": "다양한 혜택",
+        "totalAmount": null,
+        "first": null,
+        "firstAmount": null,
+        "homepage": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112798",
+        "source": "위비티",
+        "sourceUrl": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=1&ix=112798",
+        "aiRelated": true,
+        "listedOpen": true,
+        "poster": "https://www.wevity.com/upload/contest/20261209133817_a06a84d6.jpg",
+        "sourceLinks": [
+          {
+            "source": "위비티",
+            "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=1&ix=112798",
+            "title": "[내셔널지오그래픽 어패럴] 신학기 백팩 고등학생 숏폼 공모전"
+          }
+        ]
+      },
+      {
+        "name": "2026 호서대학교 지역문제 해결 청년창업 리빙랩 참여자 모집",
+        "category": "취업/창업",
+        "audience": "일반인, 대학생",
+        "organizer": "교육부, 중소벤처기업부, 충청남도, 한국연구재단, 충남앵커센터, 창업진흥원 / 호서대학교 앵커사업단, 호서대학교 창업중심대학사업단",
+        "sponsor": null,
+        "start": "2026-12-07",
+        "end": "2026-12-20",
+        "opensAt": null,
+        "closesAt": null,
+        "total": "다양한 혜택",
+        "totalAmount": null,
+        "first": null,
+        "firstAmount": null,
+        "homepage": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=112791",
+        "source": "위비티",
+        "sourceUrl": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=2&ix=112791",
+        "aiRelated": true,
+        "listedOpen": true,
+        "poster": "https://www.wevity.com/upload/contest/20261209123031_bef59a0d.jpg",
+        "sourceLinks": [
+          {
+            "source": "위비티",
+            "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=2&ix=112791",
+            "title": "2026 호서대학교 지역문제 해결 청년창업 리빙랩 참여자 모집"
+          }
+        ]
+      },
+      {
+        "name": "봄날엔 Ai런 맛 어때 공모전",
+        "category": "영상/UCC/사진",
+        "audience": "일반인, 대학생, 청소년, 기타",
+        "organizer": "봄날엔",
+        "sponsor": null,
+        "start": "2026-12-07",
+        "end": "2026-12-31",
+        "opensAt": null,
+        "closesAt": null,
+        "total": "1천만원이하",
+        "totalAmount": 10000000,
+        "first": "200만원",
+        "firstAmount": 2000000,
+        "homepage": "https://www.instagram.com/bomnaln_official/p/DgpDqkCkxh_/",
+        "source": "위비티",
+        "sourceUrl": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=2&ix=112785",
+        "aiRelated": true,
+        "listedOpen": true,
+        "poster": "https://www.wevity.com/upload/contest/20261208204235_d7b2681a.jpg",
+        "sourceLinks": [
+          {
+            "source": "위비티",
+            "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=2&ix=112785",
+            "title": "봄날엔 Ai런 맛 어때 공모전"
+          }
+        ]
+      },
+      {
         "name": "2026 자뎅 까페모리 숏폼 공모전",
         "category": "광고/마케팅 기획/아이디어 디자인",
         "audience": "대학생 대학원생",
@@ -5486,7 +5830,7 @@
         "sourceLinks": [
           {
             "source": "위비티",
-            "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=1&ix=112771",
+            "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=2&ix=112771",
             "title": "[자뎅] 2026 까페모리 대학생 말차 숏폼 영상 공모전"
           },
           {
@@ -5512,14 +5856,14 @@
         "firstAmount": 1000000,
         "homepage": "https://www.zenprep.io/challenge",
         "source": "위비티",
-        "sourceUrl": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=2&ix=112736",
+        "sourceUrl": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=3&ix=112736",
         "aiRelated": true,
         "listedOpen": true,
         "poster": "https://www.wevity.com/upload/contest/20261204183813_56428969.jpg",
         "sourceLinks": [
           {
             "source": "위비티",
-            "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=2&ix=112736",
+            "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=3&ix=112736",
             "title": "ZENprep Global AI Marketing Challenge"
           },
           {
@@ -5531,6 +5875,34 @@
             "source": "씽굿",
             "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113456",
             "title": "ZENprep Global AI marketing Challenge"
+          }
+        ]
+      },
+      {
+        "name": "2027 Beyond Your Imagination AI 숏폼 콘테스트",
+        "category": "영상/UCC/사진",
+        "audience": "일반인, 대학생, 기타",
+        "organizer": "아도바",
+        "sponsor": null,
+        "start": "2026-12-09",
+        "end": "2027-01-10",
+        "opensAt": null,
+        "closesAt": null,
+        "total": "1천만원이하",
+        "totalAmount": 10000000,
+        "first": "200만원",
+        "firstAmount": 2000000,
+        "homepage": "https://aigc.adobaro.com/events",
+        "source": "위비티",
+        "sourceUrl": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=3&ix=112723",
+        "aiRelated": true,
+        "listedOpen": true,
+        "poster": "https://www.wevity.com/upload/contest/20261208210958_f91560b5.jpg",
+        "sourceLinks": [
+          {
+            "source": "위비티",
+            "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=3&ix=112723",
+            "title": "2027 Beyond Your Imagination AI 숏폼 콘테스트"
           }
         ]
       },
@@ -5578,43 +5950,15 @@
         "firstAmount": null,
         "homepage": "https://kiwiwebtoon.com/notices/ab538cec-81ae-413d-95f1-1937a05982ab?from=wevity",
         "source": "위비티",
-        "sourceUrl": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=3&ix=112693",
+        "sourceUrl": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=4&ix=112693",
         "aiRelated": true,
         "listedOpen": true,
         "poster": "https://www.wevity.com/upload/contest/20261203150738_593551a3.jpg",
         "sourceLinks": [
           {
             "source": "위비티",
-            "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=3&ix=112693",
+            "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=4&ix=112693",
             "title": "키위웹툰 제1회 웹소설 공모전 - 당신의 이야기를 연재하세요"
-          }
-        ]
-      },
-      {
-        "name": "[YBM] 수능 영어 부스터 AI영상 공모전",
-        "category": "영상/UCC/사진",
-        "audience": "일반인, 대학생, 청소년",
-        "organizer": "YBM]",
-        "sponsor": null,
-        "start": "2026-11-26",
-        "end": "2026-12-20",
-        "opensAt": null,
-        "closesAt": null,
-        "total": "1천만원이하",
-        "totalAmount": 10000000,
-        "first": "100만원",
-        "firstAmount": 1000000,
-        "homepage": "https://www.ybmbooksam.com/s/i8g",
-        "source": "위비티",
-        "sourceUrl": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=4&ix=112629",
-        "aiRelated": true,
-        "listedOpen": true,
-        "poster": "https://www.wevity.com/upload/contest/20261130142628_3795caa5.jpg",
-        "sourceLinks": [
-          {
-            "source": "위비티",
-            "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=4&ix=112629",
-            "title": "[YBM] 수능 영어 부스터 AI영상 공모전"
           }
         ]
       },
@@ -5690,14 +6034,14 @@
         "firstAmount": 2000000,
         "homepage": "https://www.hnedu-contest.co.kr/",
         "source": "위비티",
-        "sourceUrl": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=6&ix=112487",
+        "sourceUrl": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=7&ix=112487",
         "aiRelated": true,
         "listedOpen": true,
         "poster": "https://www.wevity.com/upload/contest/20261120172614_33052976.jpg",
         "sourceLinks": [
           {
             "source": "위비티",
-            "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=6&ix=112487",
+            "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=7&ix=112487",
             "title": "제3.5회 올해의 미술 수업 공모전"
           },
           {
@@ -5756,14 +6100,14 @@
         "firstAmount": 1000000,
         "homepage": "https://bit.ly/4A2mJ2J",
         "source": "위비티",
-        "sourceUrl": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=7&ix=112295",
+        "sourceUrl": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=8&ix=112295",
         "aiRelated": true,
         "listedOpen": true,
         "poster": "https://www.wevity.com/upload/contest/20261110215952_a5bb21a1.jpg",
         "sourceLinks": [
           {
             "source": "위비티",
-            "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=7&ix=112295",
+            "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=8&ix=112295",
             "title": "[부산과학기술대학교·KNN] 2026 부산 미래 직업·평생교육 AI 영상 공모전"
           },
           {
@@ -5789,14 +6133,14 @@
         "firstAmount": 5000000,
         "homepage": "https://www.kpr.co.kr/praward/",
         "source": "위비티",
-        "sourceUrl": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=7&ix=112293",
+        "sourceUrl": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=8&ix=112293",
         "aiRelated": true,
         "listedOpen": true,
         "poster": "https://www.wevity.com/upload/contest/20261114004223_4d65e7ab.jpg",
         "sourceLinks": [
           {
             "source": "위비티",
-            "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=7&ix=112293",
+            "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=8&ix=112293",
             "title": "제24회 KPR 대학생 PR 아이디어 공모전"
           }
         ]
@@ -5817,14 +6161,14 @@
         "firstAmount": 2000000,
         "homepage": "https://www.sjcu.ac.kr/aispark/main/index.asp",
         "source": "위비티",
-        "sourceUrl": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=7&ix=112285",
+        "sourceUrl": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=8&ix=112285",
         "aiRelated": true,
         "listedOpen": true,
         "poster": "https://www.wevity.com/upload/contest/20261110165220_e67e6a38.jpg",
         "sourceLinks": [
           {
             "source": "위비티",
-            "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=7&ix=112285",
+            "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=8&ix=112285",
             "title": "세종사이버대학교 전국민 AI 공모전 (AI 불씨)"
           },
           {
@@ -5883,14 +6227,14 @@
         "firstAmount": null,
         "homepage": "https://sotong.go.kr/front/epilogue/epilogueNewViewPage.do?menu_id=527&bbs_id=adc1f1357b9341c29b608ef08f46cc4e&pagetype=bbs",
         "source": "위비티",
-        "sourceUrl": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=8&ix=111713",
+        "sourceUrl": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=9&ix=111713",
         "aiRelated": true,
         "listedOpen": true,
         "poster": "https://www.wevity.com/upload/contest/20261021043621_c561cbaf.jpg",
         "sourceLinks": [
           {
             "source": "위비티",
-            "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=8&ix=111713",
+            "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=9&ix=111713",
             "title": "[방송미디어통신위원회] 제12회 한국문화AI영상대전"
           }
         ]
@@ -5920,6 +6264,90 @@
             "source": "위비티",
             "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&gbn=view&gp=9&ix=111065",
             "title": "[CPU AI 설교연구소 x 미주복음방송(KGBC)] AI와 신학 논문 공모전"
+          }
+        ]
+      },
+      {
+        "name": "[프로그래머스] AI 캠퍼스 오픈 기념 이벤트: 취업 역량(羊) 키우기 (~1/10)",
+        "category": "IT/AI/데이터",
+        "audience": null,
+        "organizer": "프로그래머스",
+        "sponsor": null,
+        "start": "2026-12-09",
+        "end": "2027-01-10",
+        "opensAt": null,
+        "closesAt": null,
+        "total": null,
+        "totalAmount": null,
+        "first": null,
+        "firstAmount": null,
+        "homepage": "https://community.programmers.co.kr/post/14356?utm_source=allforyoung&utm_medium=community&utm_campaign=school_AIcampus_event&utm_content=poster",
+        "source": "요즘것들",
+        "sourceUrl": "https://www.allforyoung.com/posts/91369",
+        "aiRelated": true,
+        "listedOpen": false,
+        "poster": "https://cdn.allforyoung.com/media/thumbnails/2026/12/09/b2bf472c3bbc49978fe878c3077f2108.webp",
+        "sourceLinks": [
+          {
+            "source": "요즘것들",
+            "url": "https://www.allforyoung.com/posts/91369",
+            "title": "[프로그래머스] AI 캠퍼스 오픈 기념 이벤트: 취업 역량(羊) 키우기 (~1/10)"
+          }
+        ]
+      },
+      {
+        "name": "봄날엔 [봄날엔, Ai런 맛 어때?] 공모전",
+        "category": "미술/디자인/건축, 아이디어/기획",
+        "audience": null,
+        "organizer": "봄날엔",
+        "sponsor": null,
+        "start": "2026-12-07",
+        "end": "2026-12-31",
+        "opensAt": null,
+        "closesAt": null,
+        "total": "400만원",
+        "totalAmount": 4000000,
+        "first": "200만원",
+        "firstAmount": 2000000,
+        "homepage": "https://www.instagram.com/p/DgpDqkCkxh_/?utm_source=ig_web_copy_link&dmpr=MzRlODBiNWFlZA==&avpt=MzRlODBiNWFlZA==",
+        "source": "요즘것들",
+        "sourceUrl": "https://www.allforyoung.com/posts/91348",
+        "aiRelated": true,
+        "listedOpen": false,
+        "poster": "https://cdn.allforyoung.com/media/thumbnails/2026/12/08/84b7523ec12f41c4a4a0173fb8439faa.webp",
+        "sourceLinks": [
+          {
+            "source": "요즘것들",
+            "url": "https://www.allforyoung.com/posts/91348",
+            "title": "봄날엔 [봄날엔, Ai런 맛 어때?] 공모전"
+          }
+        ]
+      },
+      {
+        "name": "2027 Beyond Your Imagination AI 숏폼 콘테스트",
+        "category": "사진/영상/UCC",
+        "audience": "AI 콘텐츠 제작에 관심 있는 국내 성인 누구나",
+        "organizer": "아도바주식회사, 텐센트클라우드",
+        "sponsor": null,
+        "start": "2026-12-09",
+        "end": "2027-01-10",
+        "opensAt": null,
+        "closesAt": null,
+        "total": null,
+        "totalAmount": null,
+        "first": "200만원",
+        "firstAmount": 2000000,
+        "homepage": "https://aigc.adobaro.com/events",
+        "source": "요즘것들",
+        "sourceUrl": "https://www.allforyoung.com/posts/91297",
+        "aiRelated": true,
+        "listedOpen": false,
+        "poster": "https://cdn.allforyoung.com/media/thumbnails/2026/12/07/0e15c25cabfa4041af119f77ef7e467a.webp",
+        "sourceLinks": [
+          {
+            "source": "요즘것들",
+            "url": "https://www.allforyoung.com/posts/91297",
+            "title": "2027 Beyond Your Imagination AI 숏폼 콘테스트"
           }
         ]
       },
@@ -5981,34 +6409,6 @@
             "source": "요즘것들",
             "url": "https://www.allforyoung.com/posts/91288",
             "title": "[자뎅] 2026 대학생 숏폼 영상 공모전 – 까페모리 말차 릴스 챌린지 (대상 아이폰·총 33명 시상)"
-          }
-        ]
-      },
-      {
-        "name": "📣 2026 CSU 창업 아이디어 페스티벌에 초대합니다!",
-        "category": "창업/스타트업, IT/AI/데이터",
-        "audience": null,
-        "organizer": "조선대학교 창업지원단(창업성장지원팀)",
-        "sponsor": null,
-        "start": "2026-12-04",
-        "end": "2026-12-08",
-        "opensAt": null,
-        "closesAt": null,
-        "total": null,
-        "totalAmount": null,
-        "first": null,
-        "firstAmount": null,
-        "homepage": "https://www3.chosun.ac.kr",
-        "source": "요즘것들",
-        "sourceUrl": "https://www.allforyoung.com/posts/91203",
-        "aiRelated": true,
-        "listedOpen": false,
-        "poster": "https://cdn.allforyoung.com/media/thumbnails/2026/12/04/1c80a45a1ed649daa225208b98d166e3.webp",
-        "sourceLinks": [
-          {
-            "source": "요즘것들",
-            "url": "https://www.allforyoung.com/posts/91203",
-            "title": "📣 2026 CSU 창업 아이디어 페스티벌에 초대합니다!"
           }
         ]
       },
@@ -6387,6 +6787,34 @@
         ]
       },
       {
+        "name": "[EVENT] 2026 경기콘텐츠진흥원 기관광고 영상 응원 이벤트",
+        "category": "이벤트",
+        "audience": "어린이 초등학생 중학생 고등학생 동 연령대 청소년 대학생 대학원생 일반인 제한 없음",
+        "organizer": "경기콘텐츠진흥원",
+        "sponsor": null,
+        "start": "2026-12-08",
+        "end": "2026-12-13",
+        "opensAt": null,
+        "closesAt": null,
+        "total": null,
+        "totalAmount": null,
+        "first": null,
+        "firstAmount": null,
+        "homepage": "https://www.gcon.or.kr/gcon/main/main.do",
+        "source": "씽굿",
+        "sourceUrl": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113536",
+        "aiRelated": true,
+        "listedOpen": true,
+        "poster": "https://www.thinkcontest.com:443/thinkgood/common/display.do?filepath=contest_poster/image/&filename=012e645bcc414da6b02957f149c6e4c9.png",
+        "sourceLinks": [
+          {
+            "source": "씽굿",
+            "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113536",
+            "title": "[EVENT] 2026 경기콘텐츠진흥원 기관광고 영상 응원 이벤트"
+          }
+        ]
+      },
+      {
         "name": "곤충요리 숏폼 공모전 코칭가이드",
         "category": "영상/UCC",
         "audience": "어린이 초등학생 중학생 고등학생 동 연령대 청소년 대학생 대학원생 일반인 제한 없음",
@@ -6411,6 +6839,34 @@
             "source": "씽굿",
             "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113509",
             "title": "곤충요리 숏폼 공모전 코칭가이드"
+          }
+        ]
+      },
+      {
+        "name": "2027 Beyond Your Imagination AI 숏폼 콘테스트",
+        "category": "영상/UCC",
+        "audience": "대학생 대학원생 일반인",
+        "organizer": "아도바 주식회사 / 아도바주식회사, 텐센트클라우드",
+        "sponsor": null,
+        "start": "2026-12-09",
+        "end": "2027-01-10",
+        "opensAt": null,
+        "closesAt": null,
+        "total": null,
+        "totalAmount": null,
+        "first": "200만원",
+        "firstAmount": 2000000,
+        "homepage": "https://aigc.adobaro.com/events",
+        "source": "씽굿",
+        "sourceUrl": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113504",
+        "aiRelated": true,
+        "listedOpen": true,
+        "poster": "https://www.thinkcontest.com:443/thinkgood/common/display.do?filepath=contest_poster/image/&filename=8b7bfc83c36f4f919e069a9bb8430b4a.png",
+        "sourceLinks": [
+          {
+            "source": "씽굿",
+            "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113504",
+            "title": "2027 Beyond Your Imagination AI 숏폼 콘테스트"
           }
         ]
       },
@@ -6611,34 +7067,6 @@
         ]
       },
       {
-        "name": "2026년 전북특별자치도 도민정책 아이디어 공모전",
-        "category": "기획/아이디어",
-        "audience": "어린이 초등학생 중학생 고등학생 동 연령대 청소년 대학생 대학원생 일반인 전북도민",
-        "organizer": "전북연구원",
-        "sponsor": null,
-        "start": "2026-11-18",
-        "end": "2026-12-08",
-        "opensAt": "2026-11-18T00:00:00+09:00",
-        "closesAt": "2026-12-08T18:00:00+09:00",
-        "total": "260만원",
-        "totalAmount": 2600000,
-        "first": null,
-        "firstAmount": null,
-        "homepage": "https://www.jcon.or.kr/board/view.php?nttId=4715&bbsId=BBSMSTR_000000000016&pageId=C000000020",
-        "source": "씽굿",
-        "sourceUrl": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113378",
-        "aiRelated": true,
-        "listedOpen": true,
-        "poster": "https://www.thinkcontest.com:443/thinkgood/common/display.do?filepath=contest_poster/image/&filename=0bd4acdf763d4729b1dd09ebcdacf628.png",
-        "sourceLinks": [
-          {
-            "source": "씽굿",
-            "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113378",
-            "title": "2026년 전북특별자치도 도민정책 아이디어 공모전"
-          }
-        ]
-      },
-      {
         "name": "제1회 선봄 AI 박람회 - AI로 만든 서비스 부업 상품 공모전",
         "category": "기획/아이디어",
         "audience": "어린이 초등학생 중학생 고등학생 동 연령대 청소년 대학생 대학원생 일반인 제한 없음",
@@ -6695,34 +7123,6 @@
         ]
       },
       {
-        "name": "2026 삼색이수 브랜드 홍보 AI 숏폼 영상 공모전",
-        "category": "영상/UCC",
-        "audience": "어린이 초등학생 중학생 고등학생 동 연령대 청소년 대학생 대학원생 일반인 제한 없음",
-        "organizer": "삼색이수상권상인 협동조합",
-        "sponsor": null,
-        "start": "2026-11-25",
-        "end": "2026-12-08",
-        "opensAt": "2026-11-25T00:00:00+09:00",
-        "closesAt": "2026-12-08T23:59:00+09:00",
-        "total": "100만 원",
-        "totalAmount": 1000000,
-        "first": "50만 원",
-        "firstAmount": 500000,
-        "homepage": "https://www.instagram.com/samsaekisu/p/DgJtxU3mQ4M/",
-        "source": "씽굿",
-        "sourceUrl": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113268",
-        "aiRelated": true,
-        "listedOpen": true,
-        "poster": "https://www.thinkcontest.com:443/thinkgood/common/display.do?filepath=contest_poster/image/&filename=51dafa386dfb4ff1aa5f2c5faa27ac2c.png",
-        "sourceLinks": [
-          {
-            "source": "씽굿",
-            "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113268",
-            "title": "2026 삼색이수 브랜드 홍보 AI 숏폼 영상 공모전"
-          }
-        ]
-      },
-      {
         "name": "2026 미디어아트(빛의읍성․빛의분수대) 영상공모전",
         "category": "영상/UCC",
         "audience": "어린이 초등학생 중학생 고등학생 동 연령대 청소년 대학생 대학원생 일반인 제한 없음",
@@ -6775,34 +7175,6 @@
             "source": "씽굿",
             "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113212",
             "title": "2026년 건전한 낚시문화 콘텐츠 공모전 코칭가이드"
-          }
-        ]
-      },
-      {
-        "name": "제1회 AI 영상 공모전 「AI가 상상하는 중국」",
-        "category": "영상/UCC",
-        "audience": "어린이 초등학생 중학생 고등학생 동 연령대 청소년 대학생 대학원생 일반인 제한 없음",
-        "organizer": "공자아카데미(주) / 서울공자아카데미",
-        "sponsor": null,
-        "start": "2026-11-25",
-        "end": "2026-12-16",
-        "opensAt": "2026-11-25T00:00:00+09:00",
-        "closesAt": "2026-12-16T16:00:00+09:00",
-        "total": null,
-        "totalAmount": null,
-        "first": "50만원",
-        "firstAmount": 500000,
-        "homepage": "https://www.kongzi.co.kr/",
-        "source": "씽굿",
-        "sourceUrl": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113189",
-        "aiRelated": true,
-        "listedOpen": true,
-        "poster": "https://www.thinkcontest.com:443/thinkgood/common/display.do?filepath=contest_poster/image/&filename=231d12e4577c46b48510c71a7ec99cec.jpg",
-        "sourceLinks": [
-          {
-            "source": "씽굿",
-            "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113189",
-            "title": "제1회 AI 영상 공모전 「AI가 상상하는 중국」"
           }
         ]
       },
@@ -7365,8 +7737,8 @@
         ]
       }
     ],
-    "today": "2026-12-08",
-    "collectedAt": "2026-12-08T16:51:42+09:00",
+    "today": "2026-12-09",
+    "collectedAt": "2026-12-09T15:59:21+09:00",
     "running": false,
     "ticktick": {
       "connected": false,
